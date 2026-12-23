@@ -1,0 +1,16 @@
+[
+  {
+    "Entry": "gml_GlobalScript_input_handler",
+    "Type": 1,
+    "Find": "return 87;",
+    "ExternalFile": "input_q_beats_w.gml",
+    "OnMiss": "Notice"
+  },
+  {
+    "Entry": "gml_GlobalScript_input_handler",
+    "Type": 1,
+    "Find": "return [87];",
+    "ExternalFile": "input_q_beats_w_array.gml",
+    "OnMiss": "Notice"
+  }
+]
